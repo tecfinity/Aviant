@@ -37,6 +37,9 @@
     <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" Version="10.0.16" />
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
     <PackageVersion Include="NetEscapades.Configuration.Yaml" Version="3.1.0" />
+    <!-- Arrives through NetEscapades.Configuration.Yaml at 13.0.1 (GHSA-r5w3-c3gf-w53h, high: recursive node
+         hashing can exhaust the stack; fixed in 18.1.2). Transitive pinning lifts it. -->
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
     <PackageVersion Include="Polly" Version="8.3.0" />
     <PackageVersion Include="Scrutor" Version="4.2.2" />
